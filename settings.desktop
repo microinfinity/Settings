@@ -1,0 +1,18 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Settings
+Name[ar]=الإعدادات
+GenericName=System Settings
+GenericName[ar]=إعدادات النظام
+Comment=Obsidian System Settings & Control Center for VAXP-OS
+Comment[ar]=مركز التحكم وإعدادات النظام لنظام VAXP-OS
+Exec=settings
+TryExec=settings
+Icon=settings
+Terminal=false
+Categories=Settings;DesktopSettings;System;
+Keywords=settings;preferences;configuration;control;wifi;bluetooth;display;sound;power;obsidian;asgard;
+StartupNotify=true
+StartupWMClass=settings
+
